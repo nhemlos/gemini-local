@@ -1,0 +1,29 @@
+model_list:
+  - model_name: local-model
+    litellm_params:
+      model: ollama_chat/qwen3.6:latest
+      api_base: "http://localhost:11434"
+
+router_settings:
+  model_group_alias:
+    "gemini-2.5-pro": "local-model"
+    "gemini-2.5-flash": "local-model"
+    "gemini-2.5-flash-lite": "local-model"
+    "gemini-3-flash-preview": "local-model"
+    "gemini-3-pro-preview": "local-model"
+    "gemini-3.1-flash-lite": "local-model"
+    "gemini-3.1-flash-preview": "local-model"
+    "gemini-3.1-pro-preview": "local-model"
+    "gemini-3.2-flash-lite": "local-model"
+    "gemini-3.2-flash-preview": "local-model"
+    "gemini-3.2-pro-preview": "local-model"
+    "gemini-3.5-flash": "local-model"
+    "gemini-3.5-pro": "local-model"
+    "gemini-3.5-flash-lite": "local-model"
+    "gemini-3.6-flash": "local-model"
+    "gemini-3.6-pro": "local-model"
+    "gemini-4-flash": "local-model"
+    "gemini-4-pro": "local-model"
+    "gemini-pro": "local-model"
+    "gemini-flash": "local-model"
+    "gemini-ultra": "local-model"
